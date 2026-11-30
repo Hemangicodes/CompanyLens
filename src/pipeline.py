@@ -1,6 +1,8 @@
 import csv
 import json
 from pathlib import Path
+
+import requests
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -11,6 +13,7 @@ METADATA_PATH = PROCESSED_DIR / "documents.json"
 
 
 def main():
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
     with CSV_PATH.open("r", newline="", encoding="utf-8-sig") as file:
@@ -19,36 +22,68 @@ def main():
     records = []
 
     for document in documents:
-        pdf_path = RAW_DIR / document["local_filename"]
+        company = document["company"].strip()
+        filename = document["local_filename"].strip()
+        url = document["source_url"].strip()
+        pdf_path = RAW_DIR / filename
+
+        download_status = "already_local"
 
         if not pdf_path.exists():
-            print(f"Missing PDF: {pdf_path}")
-            status = "missing_file"
-            page_count = 0
-            text = ""
-        else:
+            try:
+                print(f"Downloading: {company}")
+                response = requests.get(url, timeout=60)
+                response.raise_for_status()
+
+                if not response.content.startswith(b"%PDF"):
+                    raise ValueError("URL did not return a PDF")
+
+                pdf_path.write_bytes(response.content)
+                download_status = "downloaded"
+
+            except Exception as error:
+                print(f"Download failed for {company}: {error}")
+                records.append({
+                    "company": company,
+                    "document_type": document["document_type"],
+                    "source_url": url,
+                    "filename": filename,
+                    "download_status": "failed",
+                    "extraction_status": "not_processed",
+                    "error": str(error)
+                })
+                continue
+
+        try:
             reader = PdfReader(str(pdf_path))
             page_text = []
 
             for page_number, page in enumerate(reader.pages, start=1):
-                extracted = page.extract_text() or ""
-                page_text.append(f"\n--- Page {page_number} ---\n{extracted}")
+                text = page.extract_text() or ""
+                page_text.append(f"\n--- Page {page_number} ---\n{text}")
 
-            text = "\n".join(page_text)
-            page_count = len(reader.pages)
+            extracted = "\n".join(page_text)
             text_path = PROCESSED_DIR / f"{pdf_path.stem}.txt"
-            text_path.write_text(text, encoding="utf-8")
-            status = "success" if text.strip() else "empty"
+            text_path.write_text(extracted, encoding="utf-8")
 
-            print(f"{document['company']}: {page_count} pages; {len(text)} characters")
+            extraction_status = "success" if extracted.strip() else "empty"
+            error_message = ""
+
+            print(f"{company}: {len(reader.pages)} pages; {extraction_status}")
+
+        except Exception as error:
+            extraction_status = "failed"
+            error_message = str(error)
+            print(f"Extraction failed for {company}: {error}")
 
         records.append({
-            "company": document["company"],
+            "company": company,
             "document_type": document["document_type"],
-            "source_url": document["source_url"],
-            "filename": document["local_filename"],
-            "page_count": page_count,
-            "extraction_status": status
+            "source_url": url,
+            "filename": filename,
+            "download_status": download_status,
+            "extraction_status": extraction_status,
+            "error": error_message
         })
 
     METADATA_PATH.write_text(
@@ -56,7 +91,7 @@ def main():
         encoding="utf-8"
     )
 
-    print(f"Metadata saved to: {METADATA_PATH}")
+    print(f"Report saved to: {METADATA_PATH}")
 
 
 if __name__ == "__main__":
