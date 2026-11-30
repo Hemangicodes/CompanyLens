@@ -1,0 +1,10 @@
+[
+  {
+    "company": "Tata Motors",
+    "document_type": "annual_report",
+    "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c733587d-fcc8-432d-89fe-1e37630d8896.pdf",
+    "filename": "test_report.pdf",
+    "page_count": 489,
+    "extraction_status": "success"
+  }
+]
