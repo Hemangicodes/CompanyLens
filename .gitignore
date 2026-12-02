@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local annual-report files and extracted text
+data/raw/*.pdf
+data/processed/*.txt
+
+# Temporary backups and one-off scripts
+*.bak
+app/main_before_*.py
+reextract_one.py

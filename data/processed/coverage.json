@@ -1,0 +1,2662 @@
+{
+  "registered_company_count": 100,
+  "companies_with_extracted_documents": 100,
+  "document_count": 295,
+  "documents": [
+    {
+      "company": "Tata Motors Ltd.",
+      "filename": "test_report.pdf",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c733587d-fcc8-432d-89fe-1e37630d8896.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 489,
+      "error": ""
+    },
+    {
+      "company": "ABB India Ltd.",
+      "filename": "AR_26416_ABB_2024_2024_A_09042025195714.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26416_ABB_2024_2024_A_09042025195714.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 285,
+      "error": ""
+    },
+    {
+      "company": "ABB India Ltd.",
+      "filename": "AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 349,
+      "error": ""
+    },
+    {
+      "company": "Adani Energy Solutions Ltd.",
+      "filename": "AR_29314_ADANIENSOL_2025_2026_A_14197639_31052026195028.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29314_ADANIENSOL_2025_2026_A_14197639_31052026195028.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 750,
+      "error": ""
+    },
+    {
+      "company": "Adani Enterprises Ltd.",
+      "filename": "AR_29299_ADANIENT_2025_2026_A_17942605_29052026223750.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29299_ADANIENT_2025_2026_A_17942605_29052026223750.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 396,
+      "error": ""
+    },
+    {
+      "company": "Adani Green Energy Ltd.",
+      "filename": "AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 337,
+      "error": ""
+    },
+    {
+      "company": "Adani Ports and Special Economic Zone Ltd.",
+      "filename": "AR_29300_ADANIPORTS_2025_2026_A_28945093_29052026225149.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29300_ADANIPORTS_2025_2026_A_28945093_29052026225149.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 430,
+      "error": ""
+    },
+    {
+      "company": "Adani Power Ltd.",
+      "filename": "AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 375,
+      "error": ""
+    },
+    {
+      "company": "Ambuja Cements Ltd.",
+      "filename": "AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 404,
+      "error": ""
+    },
+    {
+      "company": "Apollo Hospitals Enterprise Ltd.",
+      "filename": "AR_30122_APOLLOHOSP_2025_2026_A_16882027_01082026125310.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30122_APOLLOHOSP_2025_2026_A_16882027_01082026125310.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 301,
+      "error": ""
+    },
+    {
+      "company": "Asian Paints Ltd.",
+      "filename": "AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 294,
+      "error": ""
+    },
+    {
+      "company": "Avenue Supermarts Ltd.",
+      "filename": "AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 275,
+      "error": ""
+    },
+    {
+      "company": "Adani Energy Solutions Ltd.",
+      "filename": "AR_26479_ADANIENSOL_2024_2025_A_31052025235630.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26479_ADANIENSOL_2024_2025_A_31052025235630.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 684,
+      "error": ""
+    },
+    {
+      "company": "Adani Energy Solutions Ltd.",
+      "filename": "AR_24047_ADANIENSOL_2023_2024_29052024164618.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24047_ADANIENSOL_2023_2024_29052024164618.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 594,
+      "error": ""
+    },
+    {
+      "company": "Adani Enterprises Ltd.",
+      "filename": "AR_26463_ADANIENT_2024_2025_A_29052025234750.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26463_ADANIENT_2024_2025_A_29052025234750.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 610,
+      "error": ""
+    },
+    {
+      "company": "Adani Enterprises Ltd.",
+      "filename": "AR_24053_ADANIENT_2023_2024_29052024202649.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24053_ADANIENT_2023_2024_29052024202649.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 598,
+      "error": ""
+    },
+    {
+      "company": "Adani Green Energy Ltd.",
+      "filename": "AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 585,
+      "error": ""
+    },
+    {
+      "company": "Adani Green Energy Ltd.",
+      "filename": "AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 603,
+      "error": ""
+    },
+    {
+      "company": "Adani Ports and Special Economic Zone Ltd.",
+      "filename": "AR_26467_ADANIPORTS_2024_2025_A_30052025204446.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26467_ADANIPORTS_2024_2025_A_30052025204446.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 675,
+      "error": ""
+    },
+    {
+      "company": "Adani Ports and Special Economic Zone Ltd.",
+      "filename": "AR_24045_ADANIPORTS_2023_2024_28052024213002.zip",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24045_ADANIPORTS_2023_2024_28052024213002.zip",
+      "download_status": "failed",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "URL did not return a valid PDF"
+    },
+    {
+      "company": "Adani Power Ltd.",
+      "filename": "AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 638,
+      "error": ""
+    },
+    {
+      "company": "Adani Power Ltd.",
+      "filename": "AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 487,
+      "error": ""
+    },
+    {
+      "company": "Ambuja Cements Ltd.",
+      "filename": "AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 340,
+      "error": ""
+    },
+    {
+      "company": "Ambuja Cements Ltd.",
+      "filename": "AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 292,
+      "error": ""
+    },
+    {
+      "company": "Apollo Hospitals Enterprise Ltd.",
+      "filename": "AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Stream has ended unexpectedly"
+    },
+    {
+      "company": "Apollo Hospitals Enterprise Ltd.",
+      "filename": "AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 296,
+      "error": ""
+    },
+    {
+      "company": "Apollo Hospitals Enterprise Ltd.",
+      "filename": "AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 525,
+      "error": ""
+    },
+    {
+      "company": "Asian Paints Ltd.",
+      "filename": "AR_26496_ASIANPAINT_2024_2025_A_03062025224818.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26496_ASIANPAINT_2024_2025_A_03062025224818.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Reached maximum number of tokens per stream."
+    },
+    {
+      "company": "Asian Paints Ltd.",
+      "filename": "AR_24066_ASIANPAINT_2023_2024_3105202418521.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24066_ASIANPAINT_2023_2024_3105202418521.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 272,
+      "error": ""
+    },
+    {
+      "company": "Avenue Supermarts Ltd.",
+      "filename": "AR_27036_DMART_2024_2025_A_19072025202320.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 273,
+      "error": ""
+    },
+    {
+      "company": "Avenue Supermarts Ltd.",
+      "filename": "AR_24661_DMART_2023_2024_25072024183143.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24661_DMART_2023_2024_25072024183143.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 253,
+      "error": ""
+    },
+    {
+      "company": "Axis Bank Ltd.",
+      "filename": "AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 590,
+      "error": ""
+    },
+    {
+      "company": "Axis Bank Ltd.",
+      "filename": "AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 554,
+      "error": ""
+    },
+    {
+      "company": "Axis Bank Ltd.",
+      "filename": "AR_24255_AXISBANK_2023_2024_02072024133738.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24255_AXISBANK_2023_2024_02072024133738.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 517,
+      "error": ""
+    },
+    {
+      "company": "BSE Ltd.",
+      "filename": "AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 317,
+      "error": ""
+    },
+    {
+      "company": "BSE Ltd.",
+      "filename": "AR_27090_BSE_2024_2025_A_24072025103555.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27090_BSE_2024_2025_A_24072025103555.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 283,
+      "error": ""
+    },
+    {
+      "company": "BSE Ltd.",
+      "filename": "AR_24153_BSE_2023_2024_2006202415751.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24153_BSE_2023_2024_2006202415751.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 316,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Auto Ltd.",
+      "filename": "AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 444,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Auto Ltd.",
+      "filename": "AR_26883_BAJAJ-AUTO_2024_2025_A_12072025202033.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26883_BAJAJ-AUTO_2024_2025_A_12072025202033.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 358,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Auto Ltd.",
+      "filename": "AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 340,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Finance Ltd.",
+      "filename": "AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 515,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Finance Ltd.",
+      "filename": "AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 503,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Finance Ltd.",
+      "filename": "AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 464,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Finserv Ltd.",
+      "filename": "AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 442,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Finserv Ltd.",
+      "filename": "AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Bajaj Finserv Ltd.",
+      "filename": "AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 392,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Holdings & Investment Ltd.",
+      "filename": "AR_29627_BAJAJHLDNG_2025_2026_A_8290169_07072026172845.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29627_BAJAJHLDNG_2025_2026_A_8290169_07072026172845.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 257,
+      "error": ""
+    },
+    {
+      "company": "Bajaj Holdings & Investment Ltd.",
+      "filename": "AR_24209_BAJAJHLDNG_2023_2024_270620242008.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24209_BAJAJHLDNG_2023_2024_270620242008.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 245,
+      "error": ""
+    },
+    {
+      "company": "Bank of Baroda",
+      "filename": "AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 484,
+      "error": ""
+    },
+    {
+      "company": "Bank of Baroda",
+      "filename": "AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 427,
+      "error": ""
+    },
+    {
+      "company": "Bank of Baroda",
+      "filename": "AR_26252_BANKBARODA_2023_2024_2609202410320.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26252_BANKBARODA_2023_2024_2609202410320.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 454,
+      "error": ""
+    },
+    {
+      "company": "Bharat Electronics Ltd.",
+      "filename": "AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 218,
+      "error": ""
+    },
+    {
+      "company": "Bharat Electronics Ltd.",
+      "filename": "AR_27292_BEL_2024_2025_A_05082025205207.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27292_BEL_2024_2025_A_05082025205207.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 236,
+      "error": ""
+    },
+    {
+      "company": "Bharat Electronics Ltd.",
+      "filename": "AR_24820_BEL_2023_2024_05082024192715.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24820_BEL_2023_2024_05082024192715.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 208,
+      "error": ""
+    },
+    {
+      "company": "Bharat Petroleum Corporation Ltd.",
+      "filename": "AR_30160_BPCL_2025_2026_A_20618345_03082026193535.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30160_BPCL_2025_2026_A_20618345_03082026193535.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Bharat Petroleum Corporation Ltd.",
+      "filename": "AR_27205_BPCL_2024_2025_A_31072025203857.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27205_BPCL_2024_2025_A_31072025203857.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 236,
+      "error": ""
+    },
+    {
+      "company": "Bharat Petroleum Corporation Ltd.",
+      "filename": "AR_24874_BPCL_2023_2024_08082024182921.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24874_BPCL_2023_2024_08082024182921.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 217,
+      "error": ""
+    },
+    {
+      "company": "Bharti Airtel Ltd.",
+      "filename": "AR_29749_BHARTIARTL_2025_2026_A_22716516_11072026235841.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29749_BHARTIARTL_2025_2026_A_22716516_11072026235841.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Bharti Airtel Ltd.",
+      "filename": "AR_26982_BHARTIARTL_2024_2025_A_16072025225738.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26982_BHARTIARTL_2024_2025_A_16072025225738.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 288,
+      "error": ""
+    },
+    {
+      "company": "Bharti Airtel Ltd.",
+      "filename": "AR_24718_BHARTIARTL_2023_2024_29072024233637.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24718_BHARTIARTL_2023_2024_29072024233637.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 261,
+      "error": ""
+    },
+    {
+      "company": "Bosch Ltd.",
+      "filename": "AR_29692_BOSCHLTD_2025_2026_A_27408610_10072026102229.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29692_BOSCHLTD_2025_2026_A_27408610_10072026102229.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 425,
+      "error": ""
+    },
+    {
+      "company": "Bosch Ltd.",
+      "filename": "AR_26788_BOSCHLTD_2024_2025_A_08072025154303.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26788_BOSCHLTD_2024_2025_A_08072025154303.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 485,
+      "error": ""
+    },
+    {
+      "company": "Bosch Ltd.",
+      "filename": "AR_24405_BOSCHLTD_2023_2024_1007202416373.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24405_BOSCHLTD_2023_2024_1007202416373.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 209,
+      "error": ""
+    },
+    {
+      "company": "Britannia Industries Ltd.",
+      "filename": "AR_32044_BRITANNIA_2025_2026_A_8821120_16092026190351.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_32044_BRITANNIA_2025_2026_A_8821120_16092026190351.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 189,
+      "error": ""
+    },
+    {
+      "company": "Britannia Industries Ltd.",
+      "filename": "AR_27040_BRITANNIA_2024_2025_A_19072025234802.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27040_BRITANNIA_2024_2025_A_19072025234802.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 192,
+      "error": ""
+    },
+    {
+      "company": "Britannia Industries Ltd.",
+      "filename": "AR_24587_BRITANNIA_2023_2024_1907202401243.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24587_BRITANNIA_2023_2024_1907202401243.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 175,
+      "error": ""
+    },
+    {
+      "company": "CG Power and Industrial Solutions Ltd.",
+      "filename": "AR_29493_CGPOWER_2025_2026_A_11109518_30062026162136.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29493_CGPOWER_2025_2026_A_11109518_30062026162136.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 214,
+      "error": ""
+    },
+    {
+      "company": "CG Power and Industrial Solutions Ltd.",
+      "filename": "AR_26692_CGPOWER_2024_2025_A_02072025204321.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26692_CGPOWER_2024_2025_A_02072025204321.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "CG Power and Industrial Solutions Ltd.",
+      "filename": "AR_24236_CGPOWER_2023_2024_29062024145142.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24236_CGPOWER_2023_2024_29062024145142.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 365,
+      "error": ""
+    },
+    {
+      "company": "Canara Bank",
+      "filename": "AR_29282_CANBK_2025_2026_A_13649986_27052026183914.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29282_CANBK_2025_2026_A_13649986_27052026183914.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 621,
+      "error": ""
+    },
+    {
+      "company": "Canara Bank",
+      "filename": "AR_26466_CANBK_2024_2025_A_30052025183325.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26466_CANBK_2024_2025_A_30052025183325.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 645,
+      "error": ""
+    },
+    {
+      "company": "Canara Bank",
+      "filename": "AR_24067_CANBK_2023_2024_310520241973.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24067_CANBK_2023_2024_310520241973.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 533,
+      "error": ""
+    },
+    {
+      "company": "Cholamandalam Investment and Finance Company Ltd.",
+      "filename": "AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 354,
+      "error": ""
+    },
+    {
+      "company": "Cholamandalam Investment and Finance Company Ltd.",
+      "filename": "AR_26821_CHOLAFIN_2024_2025_A_09072025221445.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26821_CHOLAFIN_2024_2025_A_09072025221445.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Cholamandalam Investment and Finance Company Ltd.",
+      "filename": "AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 334,
+      "error": ""
+    },
+    {
+      "company": "Cipla Ltd.",
+      "filename": "AR_29325_CIPLA_2025_2026_A_20783341_01062026233258.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29325_CIPLA_2025_2026_A_20783341_01062026233258.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 465,
+      "error": ""
+    },
+    {
+      "company": "Cipla Ltd.",
+      "filename": "AR_26576_CIPLA_2024_2025_A_19062025210950.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26576_CIPLA_2024_2025_A_19062025210950.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Cipla Ltd.",
+      "filename": "AR_24682_CIPLA_2023_2024_2607202421292.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24682_CIPLA_2023_2024_2607202421292.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 460,
+      "error": ""
+    },
+    {
+      "company": "Coal India Ltd.",
+      "filename": "AR_30242_COALINDIA_2025_2026_A_21928224_07082026155645.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30242_COALINDIA_2025_2026_A_21928224_07082026155645.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Coal India Ltd.",
+      "filename": "AR_27257_COALINDIA_2024_2025_A_04082025110141.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27257_COALINDIA_2024_2025_A_04082025110141.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 371,
+      "error": ""
+    },
+    {
+      "company": "Coal India Ltd.",
+      "filename": "AR_24687_COALINDIA_2023_2024_2707202415317.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24687_COALINDIA_2023_2024_2707202415317.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 262,
+      "error": ""
+    },
+    {
+      "company": "Cummins India Ltd.",
+      "filename": "AR_29916_CUMMINSIND_2025_2026_U_15157578_20072026204111.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29916_CUMMINSIND_2025_2026_U_15157578_20072026204111.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 367,
+      "error": ""
+    },
+    {
+      "company": "Cummins India Ltd.",
+      "filename": "AR_29691_CUMMINSIND_2025_2026_A_15810277_09072026223111.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29691_CUMMINSIND_2025_2026_A_15810277_09072026223111.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 403,
+      "error": ""
+    },
+    {
+      "company": "Cummins India Ltd.",
+      "filename": "AR_26947_CUMMINSIND_2024_2025_A_15072025202055.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26947_CUMMINSIND_2024_2025_A_15072025202055.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 387,
+      "error": ""
+    },
+    {
+      "company": "Cummins India Ltd.",
+      "filename": "AR_24461_CUMMINSIND_2023_2024_1207202421331.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24461_CUMMINSIND_2023_2024_1207202421331.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 409,
+      "error": ""
+    },
+    {
+      "company": "DLF Ltd.",
+      "filename": "AR_29745_DLF_2025_2026_A_24964398_11072026153142.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29745_DLF_2025_2026_A_24964398_11072026153142.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 256,
+      "error": ""
+    },
+    {
+      "company": "DLF Ltd.",
+      "filename": "AR_26886_DLF_2024_2025_A_13072025091258.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26886_DLF_2024_2025_A_13072025091258.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 245,
+      "error": ""
+    },
+    {
+      "company": "DLF Ltd.",
+      "filename": "AR_24537_DLF_2023_2024_1607202422311.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24537_DLF_2023_2024_1607202422311.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 455,
+      "error": ""
+    },
+    {
+      "company": "Divi's Laboratories Ltd.",
+      "filename": "AR_29804_DIVISLAB_2025_2026_A_23371989_15072026143537.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29804_DIVISLAB_2025_2026_A_23371989_15072026143537.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 146,
+      "error": ""
+    },
+    {
+      "company": "Divi's Laboratories Ltd.",
+      "filename": "AR_26912_DIVISLAB_2024_2025_U_14072025182529.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26912_DIVISLAB_2024_2025_U_14072025182529.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 141,
+      "error": ""
+    },
+    {
+      "company": "Divi's Laboratories Ltd.",
+      "filename": "AR_26906_DIVISLAB_2024_2025_A_14072025175449.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26906_DIVISLAB_2024_2025_A_14072025175449.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 141,
+      "error": ""
+    },
+    {
+      "company": "Divi's Laboratories Ltd.",
+      "filename": "AR_24492_DIVISLAB_2023_2024_15072024162957.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24492_DIVISLAB_2023_2024_15072024162957.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Ltd.",
+      "filename": "AR_29502_DRREDDY_2025_2026_A_25681937_30062026191727.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29502_DRREDDY_2025_2026_A_25681937_30062026191727.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 285,
+      "error": ""
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Ltd.",
+      "filename": "AR_26644_DRREDDY_2024_2025_A_30062025163510.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26644_DRREDDY_2024_2025_A_30062025163510.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Ltd.",
+      "filename": "AR_24273_DRREDDY_2023_2024_02072024194727.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24273_DRREDDY_2023_2024_02072024194727.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 236,
+      "error": ""
+    },
+    {
+      "company": "Eicher Motors Ltd.",
+      "filename": "AR_30000_EICHERMOT_2025_2026_A_15831005_25072026150306.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30000_EICHERMOT_2025_2026_A_15831005_25072026150306.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 431,
+      "error": ""
+    },
+    {
+      "company": "Eicher Motors Ltd.",
+      "filename": "AR_27138_EICHERMOT_2024_2025_A_28072025184405.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27138_EICHERMOT_2024_2025_A_28072025184405.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 524,
+      "error": ""
+    },
+    {
+      "company": "Eicher Motors Ltd.",
+      "filename": "AR_24722_EICHERMOT_2023_2024_3007202417814.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24722_EICHERMOT_2023_2024_3007202417814.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 483,
+      "error": ""
+    },
+    {
+      "company": "Eternal Ltd.",
+      "filename": "AR_30059_ETERNAL_2025_2026_A_48211721_29072026204435.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30059_ETERNAL_2025_2026_A_48211721_29072026204435.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 422,
+      "error": ""
+    },
+    {
+      "company": "Eternal Ltd.",
+      "filename": "AR_27100_ETERNAL_2024_2025_A_24072025201840.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27100_ETERNAL_2024_2025_A_24072025201840.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 401,
+      "error": ""
+    },
+    {
+      "company": "Eternal Ltd.",
+      "filename": "AR_24797_ZOMATO_2023_2024_03082024162627.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24797_ZOMATO_2023_2024_03082024162627.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 397,
+      "error": ""
+    },
+    {
+      "company": "GAIL (India) Ltd.",
+      "filename": "AR_30201_GAIL_2025_2026_A_22390811_05082026133824.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30201_GAIL_2025_2026_A_22390811_05082026133824.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 426,
+      "error": ""
+    },
+    {
+      "company": "GAIL (India) Ltd.",
+      "filename": "AR_27331_GAIL_2024_2025_A_07082025170856.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27331_GAIL_2024_2025_A_07082025170856.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 426,
+      "error": ""
+    },
+    {
+      "company": "GAIL (India) Ltd.",
+      "filename": "AR_24759_GAIL_2023_2024_010820241688.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24759_GAIL_2023_2024_010820241688.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 393,
+      "error": ""
+    },
+    {
+      "company": "Godrej Consumer Products Ltd.",
+      "filename": "AR_32043_GODREJCP_2025_2026_A_9497368_16092026154019.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_32043_GODREJCP_2025_2026_A_9497368_16092026154019.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 580,
+      "error": ""
+    },
+    {
+      "company": "Godrej Consumer Products Ltd.",
+      "filename": "AR_26977_GODREJCP_2024_2025_A_16072025185902.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26977_GODREJCP_2024_2025_A_16072025185902.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 597,
+      "error": ""
+    },
+    {
+      "company": "Godrej Consumer Products Ltd.",
+      "filename": "AR_24538_GODREJCP_2023_2024_16072024221759.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24538_GODREJCP_2023_2024_16072024221759.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 589,
+      "error": ""
+    },
+    {
+      "company": "Grasim Industries Ltd.",
+      "filename": "AR_29839_GRASIM_2025_2026_A_15553535_16072026224051.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29839_GRASIM_2025_2026_A_15553535_16072026224051.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 645,
+      "error": ""
+    },
+    {
+      "company": "Grasim Industries Ltd.",
+      "filename": "AR_27780_GRASIM_2024_2025_A_16490387_28082025113556.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27780_GRASIM_2024_2025_A_16490387_28082025113556.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 628,
+      "error": ""
+    },
+    {
+      "company": "Grasim Industries Ltd.",
+      "filename": "AR_24595_GRASIM_2023_2024_19072024183929.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24595_GRASIM_2023_2024_19072024183929.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 591,
+      "error": ""
+    },
+    {
+      "company": "HCL Technologies Ltd.",
+      "filename": "AR_29915_HCLTECH_2025_2026_A_16831072_20072026200555.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29915_HCLTECH_2025_2026_A_16831072_20072026200555.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 485,
+      "error": ""
+    },
+    {
+      "company": "HCL Technologies Ltd.",
+      "filename": "AR_27254_HCLTECH_2024_2025_A_02082025194851.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27254_HCLTECH_2024_2025_A_02082025194851.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 470,
+      "error": ""
+    },
+    {
+      "company": "HCL Technologies Ltd.",
+      "filename": "AR_24617_HCLTECH_2023_2024_22072024183544.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24617_HCLTECH_2023_2024_22072024183544.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 385,
+      "error": ""
+    },
+    {
+      "company": "HDFC Asset Management Company Ltd.",
+      "filename": "AR_29324_HDFCAMC_2025_2026_A_8449172_01062026213811.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29324_HDFCAMC_2025_2026_A_8449172_01062026213811.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 328,
+      "error": ""
+    },
+    {
+      "company": "HDFC Asset Management Company Ltd.",
+      "filename": "AR_26488_HDFCAMC_2024_2025_A_03062025125844.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26488_HDFCAMC_2024_2025_A_03062025125844.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 324,
+      "error": ""
+    },
+    {
+      "company": "HDFC Asset Management Company Ltd.",
+      "filename": "AR_24290_HDFCAMC_2023_2024_03072024202249.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24290_HDFCAMC_2023_2024_03072024202249.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 311,
+      "error": ""
+    },
+    {
+      "company": "HDFC Bank Ltd.",
+      "filename": "AR_29735_HDFCBANK_2025_2026_A_12667766_11072026001055.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29735_HDFCBANK_2025_2026_A_12667766_11072026001055.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 678,
+      "error": ""
+    },
+    {
+      "company": "HDFC Bank Ltd.",
+      "filename": "AR_27115_HDFCBANK_2024_2025_U_25072025220054.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27115_HDFCBANK_2024_2025_U_25072025220054.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 591,
+      "error": ""
+    },
+    {
+      "company": "HDFC Bank Ltd.",
+      "filename": "AR_26889_HDFCBANK_2024_2025_A_14072025075626.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26889_HDFCBANK_2024_2025_A_14072025075626.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 609,
+      "error": ""
+    },
+    {
+      "company": "HDFC Bank Ltd.",
+      "filename": "AR_24576_HDFCBANK_2023_2024_18072024183453.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24576_HDFCBANK_2023_2024_18072024183453.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 610,
+      "error": ""
+    },
+    {
+      "company": "HDFC Life Insurance Company Ltd.",
+      "filename": "AR_29439_HDFCLIFE_2025_2026_A_9888379_24062026213413.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29439_HDFCLIFE_2025_2026_A_9888379_24062026213413.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 668,
+      "error": ""
+    },
+    {
+      "company": "HDFC Life Insurance Company Ltd.",
+      "filename": "AR_26594_HDFCLIFE_2024_2025_A_23062025235232.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26594_HDFCLIFE_2024_2025_A_23062025235232.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 704,
+      "error": ""
+    },
+    {
+      "company": "HDFC Life Insurance Company Ltd.",
+      "filename": "AR_24168_HDFCLIFE_2023_2024_2206202422920.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24168_HDFCLIFE_2023_2024_2206202422920.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 639,
+      "error": ""
+    },
+    {
+      "company": "Hindalco Industries Ltd.",
+      "filename": "AR_29503_HINDALCO_2025_2026_A_17392633_30062026203313.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29503_HINDALCO_2025_2026_A_17392633_30062026203313.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 460,
+      "error": ""
+    },
+    {
+      "company": "Hindalco Industries Ltd.",
+      "filename": "AR_27144_HINDALCO_2024_2025_A_28072025195347.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27144_HINDALCO_2024_2025_A_28072025195347.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 413,
+      "error": ""
+    },
+    {
+      "company": "Hindalco Industries Ltd.",
+      "filename": "AR_24716_HINDALCO_2023_2024_29072024213852.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24716_HINDALCO_2023_2024_29072024213852.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 402,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Aeronautics Ltd.",
+      "filename": "AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30166_HAL_2025_2026_U_12603450_04082026103759.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 414,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Aeronautics Ltd.",
+      "filename": "AR_30165_HAL_2025_2026_A_12603450_04082026103415.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30165_HAL_2025_2026_A_12603450_04082026103415.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Stream has ended unexpectedly"
+    },
+    {
+      "company": "Hindustan Aeronautics Ltd.",
+      "filename": "AR_27176_HAL_2024_2025_A_30072025110348.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27176_HAL_2024_2025_A_30072025110348.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 424,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Aeronautics Ltd.",
+      "filename": "AR_24772_HAL_2023_2024_020820241344.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24772_HAL_2023_2024_020820241344.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 380,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Unilever Ltd.",
+      "filename": "AR_29330_HINDUNILVR_2025_2026_A_21643813_02062026215058.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29330_HINDUNILVR_2025_2026_A_21643813_02062026215058.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 246,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Unilever Ltd.",
+      "filename": "AR_26462_HINDUNILVR_2024_2025_A_29052025214241.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26462_HINDUNILVR_2024_2025_A_29052025214241.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 236,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Unilever Ltd.",
+      "filename": "AR_24024_HINDUNILVR_2023_2024_22052024220125_05252024152617.zip",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24024_HINDUNILVR_2023_2024_22052024220125_05252024152617.zip",
+      "download_status": "failed",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "URL did not return a valid PDF"
+    },
+    {
+      "company": "Hindustan Zinc Ltd.",
+      "filename": "AR_29349_HINDZINC_2025_2026_A_20195576_05062026130301.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29349_HINDZINC_2025_2026_A_20195576_05062026130301.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 634,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Zinc Ltd.",
+      "filename": "AR_27230_HINDZINC_2024_2025_A_01082025181634.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27230_HINDZINC_2024_2025_A_01082025181634.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 298,
+      "error": ""
+    },
+    {
+      "company": "Hindustan Zinc Ltd.",
+      "filename": "AR_25982_HINDZINC_2023_2024_0609202416439.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_25982_HINDZINC_2023_2024_0609202416439.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 298,
+      "error": ""
+    },
+    {
+      "company": "Hitachi Energy India Ltd.",
+      "filename": "AR_30092_POWERINDIA_2025_2026_A_8152819_31072026141512.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30092_POWERINDIA_2025_2026_A_8152819_31072026141512.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 301,
+      "error": ""
+    },
+    {
+      "company": "Hitachi Energy India Ltd.",
+      "filename": "AR_27095_POWERINDIA_2024_2025_A_24072025163122.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27095_POWERINDIA_2024_2025_A_24072025163122.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 290,
+      "error": ""
+    },
+    {
+      "company": "Hitachi Energy India Ltd.",
+      "filename": "AR_24621_POWERINDIA_2023_2024_2207202421835.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24621_POWERINDIA_2023_2024_2207202421835.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 261,
+      "error": ""
+    },
+    {
+      "company": "Hyundai Motor India Ltd.",
+      "filename": "HYUNDAI_FY2025-26_official.pdf",
+      "source_url": "https://org3.hyundai.com/content/dam/hyundai/in/en/data/investor-relations/annual-report-26.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 189,
+      "error": ""
+    },
+    {
+      "company": "Hyundai Motor India Ltd.",
+      "filename": "AR_27291_HYUNDAI_2024_2025_A_05082025204755.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27291_HYUNDAI_2024_2025_A_05082025204755.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 183,
+      "error": ""
+    },
+    {
+      "company": "ICICI Bank Ltd.",
+      "filename": "AR_29895_ICICIBANK_2025_2026_A_23776312_18072026185534.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29895_ICICIBANK_2025_2026_A_23776312_18072026185534.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 510,
+      "error": ""
+    },
+    {
+      "company": "ICICI Bank Ltd.",
+      "filename": "AR_27289_ICICIBANK_2024_2025_A_05082025201317.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27289_ICICIBANK_2024_2025_A_05082025201317.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 459,
+      "error": ""
+    },
+    {
+      "company": "ICICI Bank Ltd.",
+      "filename": "AR_26260_ICICIBANK_2023_2024_26092024174020.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26260_ICICIBANK_2023_2024_26092024174020.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 463,
+      "error": ""
+    },
+    {
+      "company": "ITC Ltd.",
+      "filename": "AR_29459_ITC_2025_2026_A_14678177_26062026165422.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29459_ITC_2025_2026_A_14678177_26062026165422.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Reached maximum number of tokens per stream."
+    },
+    {
+      "company": "ITC Ltd.",
+      "filename": "AR_26624_ITC_2024_2025_A_27062025150548.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26624_ITC_2024_2025_A_27062025150548.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 428,
+      "error": ""
+    },
+    {
+      "company": "ITC Ltd.",
+      "filename": "AR_24214_ITC_2023_2024_28062024112224.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24214_ITC_2023_2024_28062024112224.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 456,
+      "error": ""
+    },
+    {
+      "company": "Indian Oil Corporation Ltd.",
+      "filename": "AR_30245_IOC_2025_2026_A_23732335_07082026170311.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30245_IOC_2025_2026_A_23732335_07082026170311.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Indian Oil Corporation Ltd.",
+      "filename": "AR_27335_IOC_2024_2025_A_07082025182657.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27335_IOC_2024_2025_A_07082025182657.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 474,
+      "error": ""
+    },
+    {
+      "company": "Indian Oil Corporation Ltd.",
+      "filename": "AR_24573_IOC_2023_2024_18072024175710.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24573_IOC_2023_2024_18072024175710.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Indian Railway Finance Corporation Ltd.",
+      "filename": "AR_30131_IRFC_2025_2026_A_10215459_01082026180828.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30131_IRFC_2025_2026_A_10215459_01082026180828.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 345,
+      "error": ""
+    },
+    {
+      "company": "Indian Railway Finance Corporation Ltd.",
+      "filename": "AR_27305_IRFC_2024_2025_A_06082025173313.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27305_IRFC_2024_2025_A_06082025173313.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 300,
+      "error": ""
+    },
+    {
+      "company": "Indian Railway Finance Corporation Ltd.",
+      "filename": "AR_24827_IRFC_2023_2024_06082024112436.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24827_IRFC_2023_2024_06082024112436.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 297,
+      "error": ""
+    },
+    {
+      "company": "Infosys Ltd.",
+      "filename": "AR_29313_INFY_2025_2026_U_8985411_30052026200413.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29313_INFY_2025_2026_U_8985411_30052026200413.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 384,
+      "error": ""
+    },
+    {
+      "company": "Infosys Ltd.",
+      "filename": "AR_29297_INFY_2025_2026_A_8985010_29052026200926.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29297_INFY_2025_2026_A_8985010_29052026200926.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 383,
+      "error": ""
+    },
+    {
+      "company": "Infosys Ltd.",
+      "filename": "AR_26481_INFY_2024_2025_A_02062025153945.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26481_INFY_2024_2025_A_02062025153945.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 370,
+      "error": ""
+    },
+    {
+      "company": "Infosys Ltd.",
+      "filename": "AR_24073_INFY_2023_2024_03062024153021.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24073_INFY_2023_2024_03062024153021.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 353,
+      "error": ""
+    },
+    {
+      "company": "InterGlobe Aviation Ltd.",
+      "filename": "AR_30032_INDIGO_2025_2026_A_16514151_28072026132713.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30032_INDIGO_2025_2026_A_16514151_28072026132713.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Reached maximum number of tokens per stream."
+    },
+    {
+      "company": "InterGlobe Aviation Ltd.",
+      "filename": "AR_27116_INDIGO_2024_2025_A_26072025103933.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27116_INDIGO_2024_2025_A_26072025103933.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 322,
+      "error": ""
+    },
+    {
+      "company": "InterGlobe Aviation Ltd.",
+      "filename": "AR_24753_INDIGO_2023_2024_31072024222919.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24753_INDIGO_2023_2024_31072024222919.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 315,
+      "error": ""
+    },
+    {
+      "company": "JSW Steel Ltd.",
+      "filename": "AR_29544_JSWSTEEL_2025_2026_A_28674117_02072026222732.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29544_JSWSTEEL_2025_2026_A_28674117_02072026222732.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 366,
+      "error": ""
+    },
+    {
+      "company": "JSW Steel Ltd.",
+      "filename": "AR_26716_JSWSTEEL_2024_2025_A_03072025232355.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26716_JSWSTEEL_2024_2025_A_03072025232355.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 384,
+      "error": ""
+    },
+    {
+      "company": "JSW Steel Ltd.",
+      "filename": "AR_24311_JSWSTEEL_2023_2024_0407202420444.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24311_JSWSTEEL_2023_2024_0407202420444.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 348,
+      "error": ""
+    },
+    {
+      "company": "Jindal Steel Ltd.",
+      "filename": "AR_30228_JINDALSTEL_2025_2026_A_13298510_06082026182356.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30228_JINDALSTEL_2025_2026_A_13298510_06082026182356.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 269,
+      "error": ""
+    },
+    {
+      "company": "Jindal Steel Ltd.",
+      "filename": "AR_27358_JINDALSTEL_2024_2025_A_08082025175406.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27358_JINDALSTEL_2024_2025_A_08082025175406.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 237,
+      "error": ""
+    },
+    {
+      "company": "Jindal Steel Ltd.",
+      "filename": "AR_24871_JINDALSTEL_2023_2024_080820241769.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24871_JINDALSTEL_2023_2024_080820241769.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 206,
+      "error": ""
+    },
+    {
+      "company": "Jio Financial Services Ltd.",
+      "filename": "AR_30141_JIOFIN_2025_2026_A_8079244_03082026130114.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30141_JIOFIN_2025_2026_A_8079244_03082026130114.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 143,
+      "error": ""
+    },
+    {
+      "company": "Jio Financial Services Ltd.",
+      "filename": "AR_27276_JIOFIN_2024_2025_A_05082025125059.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27276_JIOFIN_2024_2025_A_05082025125059.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 139,
+      "error": ""
+    },
+    {
+      "company": "Jio Financial Services Ltd.",
+      "filename": "AR_24864_JIOFIN_2023_2024_0808202401621.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24864_JIOFIN_2023_2024_0808202401621.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 249,
+      "error": ""
+    },
+    {
+      "company": "Kotak Mahindra Bank Ltd.",
+      "filename": "AR_32041_KOTAKBANK_2025_2026_A_9262663_16092026104828.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_32041_KOTAKBANK_2025_2026_A_9262663_16092026104828.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 447,
+      "error": ""
+    },
+    {
+      "company": "Kotak Mahindra Bank Ltd.",
+      "filename": "AR_27794_KOTAKBANK_2024_2025_A_12174639_28082025142226.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27794_KOTAKBANK_2024_2025_A_12174639_28082025142226.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 522,
+      "error": ""
+    },
+    {
+      "company": "Kotak Mahindra Bank Ltd.",
+      "filename": "AR_26266_KOTAKBANK_2023_2024_27092024172838.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26266_KOTAKBANK_2023_2024_27092024172838.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 450,
+      "error": ""
+    },
+    {
+      "company": "LTM Ltd.",
+      "filename": "AR_29256_LTM_2025_2026_A_11452441_08052026131448.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29256_LTM_2025_2026_A_11452441_08052026131448.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 276,
+      "error": ""
+    },
+    {
+      "company": "LTM Ltd.",
+      "filename": "AR_26433_LTIM_2024_2025_A_07052025121730.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26433_LTIM_2024_2025_A_07052025121730.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 1,
+      "error": ""
+    },
+    {
+      "company": "LTM Ltd.",
+      "filename": "AR_24074_LTIM_2023_2024_0306202417316.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24074_LTIM_2023_2024_0306202417316.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 239,
+      "error": ""
+    },
+    {
+      "company": "Larsen & Toubro Ltd.",
+      "filename": "AR_29259_LT_2025_2026_A_29793480_14052026183032.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29259_LT_2025_2026_A_29793480_14052026183032.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 756,
+      "error": ""
+    },
+    {
+      "company": "Larsen & Toubro Ltd.",
+      "filename": "AR_26451_LT_2024_2025_A_26052025131455.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26451_LT_2024_2025_A_26052025131455.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 739,
+      "error": ""
+    },
+    {
+      "company": "Larsen & Toubro Ltd.",
+      "filename": "AR_24119_LT_2023_2024_1106202418528.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24119_LT_2023_2024_1106202418528.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 669,
+      "error": ""
+    },
+    {
+      "company": "Mahindra & Mahindra Ltd.",
+      "filename": "AR_29572_M&M_2025_2026_A_16591991_04072026174358.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29572_M&M_2025_2026_A_16591991_04072026174358.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 267,
+      "error": ""
+    },
+    {
+      "company": "Mahindra & Mahindra Ltd.",
+      "filename": "AR_26638_M&M_2024_2025_A_28062025232952.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26638_M&M_2024_2025_A_28062025232952.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Mahindra & Mahindra Ltd.",
+      "filename": "AR_24243_M&M_2023_2024_29062024183812.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24243_M&M_2023_2024_29062024183812.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 268,
+      "error": ""
+    },
+    {
+      "company": "Maruti Suzuki India Ltd.",
+      "filename": "AR_30271_MARUTI_2025_2026_A_19335803_08082026213212.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30271_MARUTI_2025_2026_A_19335803_08082026213212.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 270,
+      "error": ""
+    },
+    {
+      "company": "Maruti Suzuki India Ltd.",
+      "filename": "AR_27293_MARUTI_2024_2025_A_05082025210558.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27293_MARUTI_2024_2025_A_05082025210558.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 254,
+      "error": ""
+    },
+    {
+      "company": "Maruti Suzuki India Ltd.",
+      "filename": "AR_26250_MARUTI_2023_2024_26092024102330.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26250_MARUTI_2023_2024_26092024102330.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 252,
+      "error": ""
+    },
+    {
+      "company": "Max Healthcare Institute Ltd.",
+      "filename": "AR_29667_MAXHEALTH_2025_2026_A_14660266_08072026194209.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29667_MAXHEALTH_2025_2026_A_14660266_08072026194209.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 321,
+      "error": ""
+    },
+    {
+      "company": "Max Healthcare Institute Ltd.",
+      "filename": "AR_26742_MAXHEALTH_2024_2025_A_04072025211500.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26742_MAXHEALTH_2024_2025_A_04072025211500.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Max Healthcare Institute Ltd.",
+      "filename": "AR_25159_MAXHEALTH_2023_2024_26082024234252.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_25159_MAXHEALTH_2023_2024_26082024234252.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 247,
+      "error": ""
+    },
+    {
+      "company": "Mazagoan Dock Shipbuilders Ltd.",
+      "filename": "AR_30197_MAZDOCK_2025_2026_A_10030945_04082026232242.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30197_MAZDOCK_2025_2026_A_10030945_04082026232242.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 329,
+      "error": ""
+    },
+    {
+      "company": "Mazagoan Dock Shipbuilders Ltd.",
+      "filename": "AR_27851_MAZDOCK_2024_2025_A_8753662_28082025230152.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27851_MAZDOCK_2024_2025_A_8753662_28082025230152.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 305,
+      "error": ""
+    },
+    {
+      "company": "Mazagoan Dock Shipbuilders Ltd.",
+      "filename": "AR_25776_MAZDOCK_2023_2024_04092024235723.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_25776_MAZDOCK_2023_2024_04092024235723.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 334,
+      "error": ""
+    },
+    {
+      "company": "Muthoot Finance Ltd.",
+      "filename": "AR_30252_MUTHOOTFIN_2025_2026_A_13395193_07082026203438.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30252_MUTHOOTFIN_2025_2026_A_13395193_07082026203438.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 276,
+      "error": ""
+    },
+    {
+      "company": "Muthoot Finance Ltd.",
+      "filename": "AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 444,
+      "error": ""
+    },
+    {
+      "company": "Muthoot Finance Ltd.",
+      "filename": "AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 428,
+      "error": ""
+    },
+    {
+      "company": "NTPC Ltd.",
+      "filename": "AR_30191_NTPC_2025_2026_A_27519509_04082026185125.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30191_NTPC_2025_2026_A_27519509_04082026185125.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "NTPC Ltd.",
+      "filename": "AR_27336_NTPC_2024_2025_A_07082025183440.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27336_NTPC_2024_2025_A_07082025183440.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 374,
+      "error": ""
+    },
+    {
+      "company": "NTPC Ltd.",
+      "filename": "AR_24828_NTPC_2023_2024_06082024115115.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24828_NTPC_2023_2024_06082024115115.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 354,
+      "error": ""
+    },
+    {
+      "company": "Nestle India Ltd.",
+      "filename": "AR_29352_NESTLEIND_2025_2026_A_19722134_05062026154628.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29352_NESTLEIND_2025_2026_A_19722134_05062026154628.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Nestle India Ltd.",
+      "filename": "AR_26487_NESTLEIND_2024_2025_A_03062025002440.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26487_NESTLEIND_2024_2025_A_03062025002440.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 313,
+      "error": ""
+    },
+    {
+      "company": "Nestle India Ltd.",
+      "filename": "AR_24138_NESTLEIND_2023_2024_15062024233329.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24138_NESTLEIND_2023_2024_15062024233329.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Reached maximum number of tokens per stream."
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Ltd.",
+      "filename": "AR_30250_ONGC_2025_2026_A_16548337_07082026200935.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30250_ONGC_2025_2026_A_16548337_07082026200935.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 697,
+      "error": ""
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Ltd.",
+      "filename": "AR_27347_ONGC_2024_2025_A_07082025205710.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27347_ONGC_2024_2025_A_07082025205710.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 709,
+      "error": ""
+    },
+    {
+      "company": "Oil & Natural Gas Corporation Ltd.",
+      "filename": "AR_24861_ONGC_2023_2024_07082024234141.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24861_ONGC_2023_2024_07082024234141.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 728,
+      "error": ""
+    },
+    {
+      "company": "Pidilite Industries Ltd.",
+      "filename": "AR_29585_PIDILITIND_2025_2026_A_11820106_06072026174206.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29585_PIDILITIND_2025_2026_A_11820106_06072026174206.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 338,
+      "error": ""
+    },
+    {
+      "company": "Pidilite Industries Ltd.",
+      "filename": "AR_26853_PIDILITIND_2024_2025_A_11072025155919.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26853_PIDILITIND_2024_2025_A_11072025155919.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 165,
+      "error": ""
+    },
+    {
+      "company": "Pidilite Industries Ltd.",
+      "filename": "AR_24445_PIDILITIND_2023_2024_12072024164847.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24445_PIDILITIND_2023_2024_12072024164847.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 162,
+      "error": ""
+    },
+    {
+      "company": "Polycab India Ltd.",
+      "filename": "AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 527,
+      "error": ""
+    },
+    {
+      "company": "Polycab India Ltd.",
+      "filename": "AR_26534_POLYCAB_2024_2025_A_09062025231342.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26534_POLYCAB_2024_2025_A_09062025231342.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 466,
+      "error": ""
+    },
+    {
+      "company": "Polycab India Ltd.",
+      "filename": "AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 262,
+      "error": ""
+    },
+    {
+      "company": "Power Finance Corporation Ltd.",
+      "filename": "AR_30267_PFC_2025_2026_A_32266374_08082026181640.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30267_PFC_2025_2026_A_32266374_08082026181640.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 589,
+      "error": ""
+    },
+    {
+      "company": "Power Finance Corporation Ltd.",
+      "filename": "AR_27758_PFC_2024_2025_A_15550394_27082025104314.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27758_PFC_2024_2025_A_15550394_27082025104314.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 256,
+      "error": ""
+    },
+    {
+      "company": "Power Finance Corporation Ltd.",
+      "filename": "AR_24735_PFC_2023_2024_3007202422929.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24735_PFC_2023_2024_3007202422929.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 453,
+      "error": ""
+    },
+    {
+      "company": "Power Grid Corporation of India Ltd.",
+      "filename": "AR_30063_POWERGRID_2025_2026_A_26285323_29072026230248.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30063_POWERGRID_2025_2026_A_26285323_29072026230248.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 366,
+      "error": ""
+    },
+    {
+      "company": "Power Grid Corporation of India Ltd.",
+      "filename": "AR_27256_POWERGRID_2024_2025_A_03082025200555.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27256_POWERGRID_2024_2025_A_03082025200555.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Power Grid Corporation of India Ltd.",
+      "filename": "AR_24747_POWERGRID_2023_2024_31072024172055.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24747_POWERGRID_2023_2024_31072024172055.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 317,
+      "error": ""
+    },
+    {
+      "company": "Punjab National Bank",
+      "filename": "AR_29283_PNB_2025_2026_A_11706707_27052026194557.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29283_PNB_2025_2026_A_11706707_27052026194557.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 237,
+      "error": ""
+    },
+    {
+      "company": "Punjab National Bank",
+      "filename": "AR_26845_PNB_2024_2025_A_11072025115744.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26845_PNB_2024_2025_A_11072025115744.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 558,
+      "error": ""
+    },
+    {
+      "company": "Punjab National Bank",
+      "filename": "AR_24104_PNB_2023_2024_06062024201232.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24104_PNB_2023_2024_06062024201232.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 519,
+      "error": ""
+    },
+    {
+      "company": "Reliance Industries Ltd.",
+      "filename": "AR_29285_RELIANCE_2025_2026_A_11007429_28052026133947.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29285_RELIANCE_2025_2026_A_11007429_28052026133947.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 187,
+      "error": ""
+    },
+    {
+      "company": "Reliance Industries Ltd.",
+      "filename": "AR_27322_RELIANCE_2024_2025_A_07082025114457.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27322_RELIANCE_2024_2025_A_07082025114457.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 174,
+      "error": ""
+    },
+    {
+      "company": "Reliance Industries Ltd.",
+      "filename": "AR_24850_RELIANCE_2023_2024_07082024143222.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24850_RELIANCE_2023_2024_07082024143222.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 181,
+      "error": ""
+    },
+    {
+      "company": "SBI Life Insurance Company Ltd.",
+      "filename": "AR_29974_SBILIFE_2025_2026_A_12296748_23072026224207.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29974_SBILIFE_2025_2026_A_12296748_23072026224207.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 262,
+      "error": ""
+    },
+    {
+      "company": "SBI Life Insurance Company Ltd.",
+      "filename": "AR_27343_SBILIFE_2024_2025_A_07082025191121.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27343_SBILIFE_2024_2025_A_07082025191121.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 265,
+      "error": ""
+    },
+    {
+      "company": "SBI Life Insurance Company Ltd.",
+      "filename": "AR_24795_SBILIFE_2023_2024_0308202415546.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24795_SBILIFE_2023_2024_0308202415546.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 475,
+      "error": ""
+    },
+    {
+      "company": "Samvardhana Motherson International Ltd.",
+      "filename": "AR_29638_MOTHERSON_2025_2026_A_21633133_07072026201703.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29638_MOTHERSON_2025_2026_A_21633133_07072026201703.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 775,
+      "error": ""
+    },
+    {
+      "company": "Samvardhana Motherson International Ltd.",
+      "filename": "AR_27298_MOTHERSON_2024_2025_A_05082025234938.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27298_MOTHERSON_2024_2025_A_05082025234938.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 423,
+      "error": ""
+    },
+    {
+      "company": "Samvardhana Motherson International Ltd.",
+      "filename": "AR_24845_MOTHERSON_2023_2024_06082024215114.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24845_MOTHERSON_2023_2024_06082024215114.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 363,
+      "error": ""
+    },
+    {
+      "company": "Shriram Finance Ltd.",
+      "filename": "AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 298,
+      "error": ""
+    },
+    {
+      "company": "Shriram Finance Ltd.",
+      "filename": "AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 560,
+      "error": ""
+    },
+    {
+      "company": "Shriram Finance Ltd.",
+      "filename": "AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 512,
+      "error": ""
+    },
+    {
+      "company": "Siemens Energy India Ltd.",
+      "filename": "AR_29219_ENRIN_2024_2025_A_6164613_16012026150254.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29219_ENRIN_2024_2025_A_6164613_16012026150254.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 185,
+      "error": ""
+    },
+    {
+      "company": "Siemens Ltd.",
+      "filename": "AR_29759_SIEMENS_2024_2026_A_21354062_13072026172733.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29759_SIEMENS_2024_2026_A_21354062_13072026172733.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 343,
+      "error": ""
+    },
+    {
+      "company": "Siemens Ltd.",
+      "filename": "AR_26388_SIEMENS_2023_2024_A_14012025171439.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26388_SIEMENS_2023_2024_A_14012025171439.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 377,
+      "error": ""
+    },
+    {
+      "company": "Solar Industries India Ltd.",
+      "filename": "AR_29920_SOLARINDS_2025_2026_A_21108453_20072026212751.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29920_SOLARINDS_2025_2026_A_21108453_20072026212751.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 347,
+      "error": ""
+    },
+    {
+      "company": "Solar Industries India Ltd.",
+      "filename": "AR_26632_SOLARINDS_2024_2025_A_27062025215527.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26632_SOLARINDS_2024_2025_A_27062025215527.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Solar Industries India Ltd.",
+      "filename": "AR_24197_SOLARINDS_2023_2024_26062024185125.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24197_SOLARINDS_2023_2024_26062024185125.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 322,
+      "error": ""
+    },
+    {
+      "company": "State Bank of India",
+      "filename": "AR_29279_SBIN_2025_2026_A_22551017_26052026223038.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29279_SBIN_2025_2026_A_22551017_26052026223038.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 593,
+      "error": ""
+    },
+    {
+      "company": "State Bank of India",
+      "filename": "AR_26445_SBIN_2024_2025_A_21052025215909.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26445_SBIN_2024_2025_A_21052025215909.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 518,
+      "error": ""
+    },
+    {
+      "company": "State Bank of India",
+      "filename": "AR_24037_SBIN_2023_2024_27052024232418.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24037_SBIN_2023_2024_27052024232418.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 486,
+      "error": ""
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Ltd.",
+      "filename": "AR_29590_SUNPHARMA_2025_2026_A_19925421_06072026185825.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29590_SUNPHARMA_2025_2026_A_19925421_06072026185825.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 345,
+      "error": ""
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Ltd.",
+      "filename": "AR_26732_SUNPHARMA_2024_2025_A_04072025175058.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26732_SUNPHARMA_2024_2025_A_04072025175058.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 327,
+      "error": ""
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Ltd.",
+      "filename": "AR_24355_SUNPHARMA_2023_2024_08072024153247.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24355_SUNPHARMA_2023_2024_08072024153247.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 313,
+      "error": ""
+    },
+    {
+      "company": "TVS Motor Company Ltd.",
+      "filename": "AR_29477_TVSMOTOR_2025_2026_A_20556664_29062026134556.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29477_TVSMOTOR_2025_2026_A_20556664_29062026134556.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 212,
+      "error": ""
+    },
+    {
+      "company": "TVS Motor Company Ltd.",
+      "filename": "AR_27117_TVSMOTOR_2024_2025_A_26072025144434.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27117_TVSMOTOR_2024_2025_A_26072025144434.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 192,
+      "error": ""
+    },
+    {
+      "company": "TVS Motor Company Ltd.",
+      "filename": "AR_24465_TVSMOTOR_2023_2024_12072024223417.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24465_TVSMOTOR_2023_2024_12072024223417.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 178,
+      "error": ""
+    },
+    {
+      "company": "Tata Capital Ltd.",
+      "filename": "AR_29962_TATACAP_2025_2026_A_7761580_23072026162807.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29962_TATACAP_2025_2026_A_7761580_23072026162807.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 585,
+      "error": ""
+    },
+    {
+      "company": "Tata Consultancy Services Ltd.",
+      "filename": "AR_29263_TCS_2025_2026_A_17427580_15052026234830.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29263_TCS_2025_2026_A_17427580_15052026234830.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 361,
+      "error": ""
+    },
+    {
+      "company": "Tata Consultancy Services Ltd.",
+      "filename": "AR_26456_TCS_2024_2025_A_27052025233502.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26456_TCS_2024_2025_A_27052025233502.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 337,
+      "error": ""
+    },
+    {
+      "company": "Tata Consultancy Services Ltd.",
+      "filename": "AR_24011_TCS_2023_2024_09052024003541_05252024152628.zip",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24011_TCS_2023_2024_09052024003541_05252024152628.zip",
+      "download_status": "failed",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "URL did not return a valid PDF"
+    },
+    {
+      "company": "Tata Consumer Products Ltd.",
+      "filename": "AR_29265_TATACONSUM_2025_2026_A_24796706_17052026194019.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29265_TATACONSUM_2025_2026_A_24796706_17052026194019.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 429,
+      "error": ""
+    },
+    {
+      "company": "Tata Consumer Products Ltd.",
+      "filename": "AR_26447_TATACONSUM_2024_2025_A_22052025230755.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26447_TATACONSUM_2024_2025_A_22052025230755.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 467,
+      "error": ""
+    },
+    {
+      "company": "Tata Consumer Products Ltd.",
+      "filename": "AR_24022_TATACONSUM_2023_2024_21052024232404_05252024152631.zip",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24022_TATACONSUM_2023_2024_21052024232404_05252024152631.zip",
+      "download_status": "failed",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "URL did not return a valid PDF"
+    },
+    {
+      "company": "Tata Motors Ltd.",
+      "filename": "AR_29361_TMCV_2025_2026_A_20847723_06062026213355.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29361_TMCV_2025_2026_A_20847723_06062026213355.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 489,
+      "error": ""
+    },
+    {
+      "company": "Tata Motors Passenger Vehicles Ltd.",
+      "filename": "AR_29395_TMPV_2025_2026_A_21445169_15062026215933.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29395_TMPV_2025_2026_A_21445169_15062026215933.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 585,
+      "error": ""
+    },
+    {
+      "company": "Tata Motors Passenger Vehicles Ltd.",
+      "filename": "AR_27753_TATAMOTORS_2024_2025_A_29318961_26082025223051.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27753_TATAMOTORS_2024_2025_A_29318961_26082025223051.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 591,
+      "error": ""
+    },
+    {
+      "company": "Tata Motors Passenger Vehicles Ltd.",
+      "filename": "AR_24058_TATAMOTORS_2023_2024_310520242633.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24058_TATAMOTORS_2023_2024_310520242633.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 531,
+      "error": ""
+    },
+    {
+      "company": "Tata Power Co. Ltd.",
+      "filename": "AR_29380_TATAPOWER_2025_2026_A_16197784_10062026203510.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29380_TATAPOWER_2025_2026_A_16197784_10062026203510.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 361,
+      "error": ""
+    },
+    {
+      "company": "Tata Power Co. Ltd.",
+      "filename": "AR_26536_TATAPOWER_2024_2025_A_10062025233130.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26536_TATAPOWER_2024_2025_A_10062025233130.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Tata Power Co. Ltd.",
+      "filename": "AR_24164_TATAPOWER_2023_2024_21062024194840.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24164_TATAPOWER_2023_2024_21062024194840.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 597,
+      "error": ""
+    },
+    {
+      "company": "Tata Steel Ltd.",
+      "filename": "AR_29336_TATASTEEL_2025_2026_A_19703090_03062026194432.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29336_TATASTEEL_2025_2026_A_19703090_03062026194432.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 584,
+      "error": ""
+    },
+    {
+      "company": "Tata Steel Ltd.",
+      "filename": "AR_26523_TATASTEEL_2024_2025_A_06062025193058.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26523_TATASTEEL_2024_2025_A_06062025193058.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 554,
+      "error": ""
+    },
+    {
+      "company": "Tata Steel Ltd.",
+      "filename": "AR_24166_TATASTEEL_2023_2024_2206202419194.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24166_TATASTEEL_2023_2024_2206202419194.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 582,
+      "error": ""
+    },
+    {
+      "company": "Tech Mahindra Ltd.",
+      "filename": "AR_29435_TECHM_2025_2026_A_15304795_23062026234616.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29435_TECHM_2025_2026_A_15304795_23062026234616.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 710,
+      "error": ""
+    },
+    {
+      "company": "Tech Mahindra Ltd.",
+      "filename": "AR_26592_TECHM_2024_2025_A_23062025224043.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26592_TECHM_2024_2025_A_23062025224043.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 718,
+      "error": ""
+    },
+    {
+      "company": "Tech Mahindra Ltd.",
+      "filename": "AR_24212_TECHM_2023_2024_27062024232127.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24212_TECHM_2023_2024_27062024232127.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 495,
+      "error": ""
+    },
+    {
+      "company": "Titan Company Ltd.",
+      "filename": "AR_29549_TITAN_2025_2026_A_11906853_03072026125809.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29549_TITAN_2025_2026_A_11906853_03072026125809.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 473,
+      "error": ""
+    },
+    {
+      "company": "Titan Company Ltd.",
+      "filename": "AR_26625_TITAN_2024_2025_A_27062025152121.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26625_TITAN_2024_2025_A_27062025152121.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Titan Company Ltd.",
+      "filename": "AR_24142_TITAN_2023_2024_18062024113823.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24142_TITAN_2023_2024_18062024113823.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 451,
+      "error": ""
+    },
+    {
+      "company": "Torrent Pharmaceuticals Ltd.",
+      "filename": "AR_29317_TORNTPHARM_2025_2026_A_9846495_01062026144519.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29317_TORNTPHARM_2025_2026_A_9846495_01062026144519.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 227,
+      "error": ""
+    },
+    {
+      "company": "Torrent Pharmaceuticals Ltd.",
+      "filename": "AR_26730_TORNTPHARM_2024_2025_A_04072025173901.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26730_TORNTPHARM_2024_2025_A_04072025173901.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Torrent Pharmaceuticals Ltd.",
+      "filename": "AR_24244_TORNTPHARM_2023_2024_29062024192441.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24244_TORNTPHARM_2023_2024_29062024192441.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 204,
+      "error": ""
+    },
+    {
+      "company": "Trent Ltd.",
+      "filename": "AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 262,
+      "error": ""
+    },
+    {
+      "company": "Trent Ltd.",
+      "filename": "AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 237,
+      "error": ""
+    },
+    {
+      "company": "Trent Ltd.",
+      "filename": "AR_24018_TRENT_2023_2024_18052024194352_05252024152623.zip",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24018_TRENT_2023_2024_18052024194352_05252024152623.zip",
+      "download_status": "failed",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "URL did not return a valid PDF"
+    },
+    {
+      "company": "UltraTech Cement Ltd.",
+      "filename": "AR_29978_ULTRACEMCO_2025_2026_A_20670730_24072026120407.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29978_ULTRACEMCO_2025_2026_A_20670730_24072026120407.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 327,
+      "error": ""
+    },
+    {
+      "company": "UltraTech Cement Ltd.",
+      "filename": "AR_27126_ULTRACEMCO_2024_2025_A_28072025142546.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27126_ULTRACEMCO_2024_2025_A_28072025142546.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 293,
+      "error": ""
+    },
+    {
+      "company": "UltraTech Cement Ltd.",
+      "filename": "AR_26244_ULTRACEMCO_2023_2024_250920241923.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26244_ULTRACEMCO_2023_2024_250920241923.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 270,
+      "error": ""
+    },
+    {
+      "company": "Union Bank of India",
+      "filename": "AR_29409_UNIONBANK_2025_2026_A_12333320_18062026210023.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29409_UNIONBANK_2025_2026_A_12333320_18062026210023.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 707,
+      "error": ""
+    },
+    {
+      "company": "Union Bank of India",
+      "filename": "AR_26802_UNIONBANK_2024_2025_U_09072025061826.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26802_UNIONBANK_2024_2025_U_09072025061826.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Union Bank of India",
+      "filename": "AR_26801_UNIONBANK_2024_2025_A_09072025005319.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26801_UNIONBANK_2024_2025_A_09072025005319.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Union Bank of India",
+      "filename": "AR_24196_UNIONBANK_2023_2024_2606202418537.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24196_UNIONBANK_2023_2024_2606202418537.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 417,
+      "error": ""
+    },
+    {
+      "company": "Varun Beverages Ltd.",
+      "filename": "AR_29236_VBL_2025_2025_A_12339974_09032026143558.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29236_VBL_2025_2025_A_12339974_09032026143558.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 460,
+      "error": ""
+    },
+    {
+      "company": "Varun Beverages Ltd.",
+      "filename": "AR_26843_VBL_2024_2024_A_11072025110451.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26843_VBL_2024_2024_A_11072025110451.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 461,
+      "error": ""
+    },
+    {
+      "company": "Vedanta Ltd.",
+      "filename": "AR_32042_VEDL_2025_2026_A_10111875_16092026144013.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_32042_VEDL_2025_2026_A_10111875_16092026144013.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 388,
+      "error": ""
+    },
+    {
+      "company": "Vedanta Ltd.",
+      "filename": "AR_26570_VEDL_2024_2025_A_18062025151918.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26570_VEDL_2024_2025_A_18062025151918.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Vedanta Ltd.",
+      "filename": "AR_24143_VEDL_2023_2024_18062024153658.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24143_VEDL_2023_2024_18062024153658.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 339,
+      "error": ""
+    },
+    {
+      "company": "Vodafone Idea Ltd.",
+      "filename": "AR_30194_IDEA_2025_2026_A_7288659_04082026202915.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_30194_IDEA_2025_2026_A_7288659_04082026202915.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 372,
+      "error": ""
+    },
+    {
+      "company": "Vodafone Idea Ltd.",
+      "filename": "AR_27231_IDEA_2024_2025_A_01082025181937.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_27231_IDEA_2024_2025_A_01082025181937.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 361,
+      "error": ""
+    },
+    {
+      "company": "Vodafone Idea Ltd.",
+      "filename": "AR_24822_IDEA_2023_2024_05082024223728.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24822_IDEA_2023_2024_05082024223728.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 365,
+      "error": ""
+    },
+    {
+      "company": "Wipro Ltd.",
+      "filename": "AR_29427_WIPRO_2025_2026_A_8877705_22062026190140.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29427_WIPRO_2025_2026_A_8877705_22062026190140.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 561,
+      "error": ""
+    },
+    {
+      "company": "Wipro Ltd.",
+      "filename": "AR_26582_WIPRO_2024_2025_A_21062025124943.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26582_WIPRO_2024_2025_A_21062025124943.pdf",
+      "download_status": "already_local",
+      "extraction_status": "failed",
+      "page_count": 0,
+      "error": "Invalid object in /Pages"
+    },
+    {
+      "company": "Wipro Ltd.",
+      "filename": "AR_24178_WIPRO_2023_2024_24062024195724.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24178_WIPRO_2023_2024_24062024195724.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 502,
+      "error": ""
+    },
+    {
+      "company": "Zydus Lifesciences Ltd.",
+      "filename": "AR_29701_ZYDUSLIFE_2025_2026_A_16334302_10072026135338.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_29701_ZYDUSLIFE_2025_2026_A_16334302_10072026135338.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 447,
+      "error": ""
+    },
+    {
+      "company": "Zydus Lifesciences Ltd.",
+      "filename": "AR_26962_ZYDUSLIFE_2024_2025_A_16072025161731.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_26962_ZYDUSLIFE_2024_2025_A_16072025161731.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 481,
+      "error": ""
+    },
+    {
+      "company": "Zydus Lifesciences Ltd.",
+      "filename": "AR_24422_ZYDUSLIFE_2023_2024_11072024174451.pdf",
+      "source_url": "https://nsearchives.nseindia.in/annual_reports/AR_24422_ZYDUSLIFE_2023_2024_11072024174451.pdf",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 401,
+      "error": ""
+    },
+    {
+      "company": "Vedanta Aluminium Metal Ltd.",
+      "filename": "Annual-Report-FY-26.pdf",
+      "source_url": "https://vedantaaluminium.com/investors/results-and-reports/",
+      "download_status": "already_local",
+      "extraction_status": "success",
+      "page_count": 33,
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+﻿"company","local_filename","original_label","period_start","period_end","period_basis","evidence"
+"ABB India Ltd.","AR_26416_ABB_2024_2024_A_09042025195714.pdf","2024","2024-01-01","2024-12-31","calendar_year","Extracted report page 1: financial year ended December 31, 2024."
+"ABB India Ltd.","AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf","2025","2025-01-01","2025-12-31","calendar_year","Extracted report page 1: financial year ended December 31, 2025."
+"Siemens Ltd.","AR_29759_SIEMENS_2024_2026_A_21354062_13072026172733.pdf","NSE-tag-2024-2026","2024-10-01","2026-03-31","extended_reporting_period","Extracted report page 1: October 1, 2024 to March 31, 2026."
+"Varun Beverages Ltd.","AR_29236_VBL_2025_2025_A_12339974_09032026143558.pdf","NSE-tag-2025-2025","2025-01-01","2025-12-31","calendar_year","Extracted report page 1: financial year ended December 31, 2025."
+"Varun Beverages Ltd.","AR_26843_VBL_2024_2024_A_11072025110451.pdf","NSE-tag-2024-2024","2024-01-01","2024-12-31","calendar_year","Extracted report page 1: financial year ended December 31, 2024."
+"Siemens Energy India Ltd.","AR_29219_ENRIN_2024_2025_A_6164613_16012026150254.pdf","NSE-tag-2024-2025","2024-10-01","2025-09-30","september_year_end","Extracted report text confirms September 30, 2025 as year-end. Start date October 1, 2024 inferred from FY 2024-25 label and September year-end; start date not explicitly confirmed in excerpt."
