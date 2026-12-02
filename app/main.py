@@ -22,6 +22,8 @@ INTELLIGENCE_FILE = ROOT / "data" / "processed" / "company_intelligence.json"
 
 # -------------------- Company profile --------------------
 
+# -------------------- Company profile --------------------
+
 st.divider()
 st.subheader("Company profile")
 
@@ -66,6 +68,32 @@ else:
                 use_container_width=True,
                 hide_index=True,
             )
+
+        if EVIDENCE_FILE.exists():
+            profile_ev_df = pd.read_csv(EVIDENCE_FILE).fillna("")
+            company_profile_ev = profile_ev_df[
+                profile_ev_df["company"].astype(str) == selected_profile_name
+            ]
+            if not company_profile_ev.empty:
+                st.markdown("**Extracted evidence items for selected company**")
+                ev_cols = [
+                    c for c in ["financial_year", "category", "snippet", "page", "source_url"]
+                    if c in company_profile_ev.columns
+                ]
+                ev_config = {}
+                if "source_url" in ev_cols:
+                    ev_config["source_url"] = st.column_config.LinkColumn(
+                        "Source report",
+                        display_text="Open source",
+                    )
+                st.dataframe(
+                    company_profile_ev[ev_cols],
+                    column_config=ev_config,
+                    use_container_width=True,
+                    hide_index=True,
+                )
+            else:
+                st.info("No detailed evidence snippets found for this company yet (insufficient/missing extracted evidence).")
 
         st.caption(
             "This profile summarizes extracted evidence candidates. "
